@@ -52,3 +52,153 @@ body{font-size:15px;background:radial-gradient(ellipse at 80% -5%,#e9edff88,tran
 .filter-row{flex-wrap:wrap;overflow:visible}.filter-row>*{flex:0 0 auto}.button:focus-visible,.nav-item:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #7398da;outline-offset:2px}
 
 .book-assignment-reference{margin:12px 0;border:1px solid #e2e7df;border-radius:12px;background:#fff}.book-assignment-reference>summary,.homework-attempt-history>summary{padding:12px 14px;color:#405844;font-weight:700;cursor:pointer}.book-assignment-reference[open]>summary{border-bottom:1px solid #e8ece5}.book-assignment-reference .school-assignment{padding:14px 16px}.homework-attempt-history{margin:10px 0;color:#536274;font-size:13px}.self-check-question:disabled{opacity:1}.self-check-question input:disabled{cursor:default}.self-check-feedback{line-height:1.55}
+
+/* Shared typography and form states, including offline fallbacks */
+[hidden]{display:none!important}
+body,button,select,input,textarea,.public-brand,.public-section h2,.public-card h3,.public-hero h1,.auth-box h2,.brand,.button,.nav-item,.course-continue,.lesson-open,.week-picker,.filter-chip,.text-link,.auth-form input,.report-fields textarea,.report-fields select,.schedule-event .event-open,.hero-kicker,.progress-caption,.lesson-copy h3,.course-card h3,.schedule-summary-title,.streak strong,.course-label,.homework-count strong{font-family:Manrope,"Segoe UI",Arial,sans-serif}
+:where(h1,h2,h3,p,strong,small,legend,summary,.profile-copy,.report-row,.teacher-stat){overflow-wrap:anywhere}
+button,select,summary{cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid #bd621d;outline-offset:3px}
+body:has(.auth-modal.open){overflow:hidden}
+.public-site{color:#20382f}
+.public-hero{grid-template-columns:1.12fr 1fr;padding:52px 0 36px;gap:5%}
+.public-hero h1{color:#1f382e;font-size:clamp(36px,4.5vw,62px);letter-spacing:-.045em;line-height:1.1;text-wrap:balance}
+.public-hero h1 em{font-style:normal;color:#467650}
+.public-hero p{font-size:17px}
+.public-brand,.public-brand-mark{font-weight:800}
+.public-brand-mark{background:#28563b}
+.step-actions,.task-tools,.find-row,#sampleOptions{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.step-actions{margin-top:24px;gap:20px}
+.step-actions .button,.public-nav .button{min-height:44px}
+.learn-more,.plan-link,.find-row button{color:#29543e;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px;background:none;border:none;padding:8px 0}
+.sample{padding:24px;border-radius:26px;background:radial-gradient(circle at 90% 5%,#4e7752 0%,transparent 56%),#214e3d;box-shadow:0 18px 38px #193b3120;position:relative}
+.sample-top{display:flex;justify-content:space-between;color:#eef7c1;font-size:12px;letter-spacing:.1em;font-weight:800;margin:0 5px 20px}
+.sample-sheet{background:linear-gradient(#82927213 1px,transparent 1px),linear-gradient(90deg,#82927213 1px,transparent 1px),#fffef7;background-size:24px 24px;border-radius:16px;padding:26px;box-shadow:0 6px 0 #d3deaf;min-height:282px}
+#sampleSubject{display:inline-block;border-radius:7px;padding:7px 10px;background:#ffe2a8;color:#60430e;font-weight:750;font-size:13px}
+#sampleTitle{font-size:clamp(19px,1.7vw,24px);line-height:1.3;margin:16px 0 20px;letter-spacing:-.02em}
+#sampleOptions button{flex:1 1 70px;background:white;padding:10px;border:1px solid #bccbc0;border-radius:11px;font-weight:750;font-size:17px;min-height:48px;color:#1d4332}
+#sampleOptions button:hover:enabled{border-color:#37633d;box-shadow:0 3px 8px #193b311c}
+#sampleOptions .right{background:#d4f0bb;border-color:#649344}
+#sampleOptions .wrong{background:#ffeddf;border-color:#c47a4c}
+#sampleFeedback{font-size:14px;line-height:1.5;margin:17px 0 0;color:#3c5145}
+#sampleNext{margin-top:12px}
+.public-card:nth-child(1) .symbol{background:#ffeab9;color:#7e581a}
+.public-card:nth-child(2) .symbol{background:#e6e3ff;color:#504689}
+.public-grid .public-card,.public-steps .public-step{border-radius:18px}
+.public-hero+.public-section{padding-top:36px}
+.public-section h2{letter-spacing:-.03em}
+.public-site .public-section-lead{font-size:16px}
+.learning-plan{display:flex;justify-content:space-between;gap:25px;align-items:center;min-height:265px;background:radial-gradient(circle at 86% 18%,#547d50,transparent 49%),#204e3d}
+.learning-plan .hero-text{width:auto;flex:1}
+.learning-plan h2{font-size:clamp(23px,2.25vw,33px);text-wrap:balance;margin:14px 0;letter-spacing:-.03em}
+.learning-plan .hero-kicker{color:#e1f5af;letter-spacing:.1em}
+.learning-plan p{color:#f0f6eb;margin:6px 0}
+.learning-plan .plan-link{color:white}
+.progress-orbit{width:174px;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:conic-gradient(#d8f491 var(--arc),#ffffff38 0);position:relative;flex:none;margin:0 5%}
+.progress-orbit:before,.progress-orbit:after{content:"";position:absolute;inset:-18%;border:1px solid #f6ffcd42;border-radius:50%;transform:rotate(-25deg) scaleX(1.22) scaleY(.65)}
+.progress-orbit:after{transform:rotate(25deg) scaleX(1.22) scaleY(.65)}
+.progress-core{position:relative;z-index:1;width:89%;height:89%;border-radius:50%;background:#315d43;display:grid;place-content:center;text-align:center;gap:5px;color:white;font-size:13px}
+.progress-core strong{font-size:29px;line-height:1.15}
+.course-continue,.lesson-open,.topic-link,.nav-item{font-size:14px;font-weight:650}
+.course-card .course-continue,.lesson-open{min-height:40px}
+.nav-item{gap:8px;padding-inline:9px;text-align:left}
+.nav-badge{padding:3px 6px}
+.find-row{margin:0 0 20px}
+.find-row input,.find-row select{min-height:44px;padding:10px 13px;color:#234337;background:white;border:1px solid #cbd8cd;border-radius:10px;font-size:15px;min-width:0;max-width:100%}
+.find-row input{flex:1 1 240px}
+.result-count,#reviewCount{color:#526158;font-size:14px}
+.task-tools{margin:12px 0}
+.draft-label{font-size:13px;color:#366044;display:block;margin:4px 0}
+.homework-card,.quiz-question,.self-check-question,.assessment-question,.lesson-card,.modal-card,.schedule-event{min-width:0;scroll-margin:18px}
+.homework-card,.lesson-card{overflow-wrap:anywhere}
+.homework-copy .topic-link{font-size:14px}
+.lesson-copy p,.homework-copy p,.self-check-question legend,.quiz-question legend,.assessment-question legend{font-size:15px;line-height:1.55}
+.task-tools [aria-expanded="true"]{background:#dfece1;color:#254c31}
+.modal-card{width:min(740px,100%);max-height:91dvh;overscroll-behavior:contain}
+.modal-close{position:sticky;top:0;float:right;z-index:4;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:white;box-shadow:0 2px 10px #22372824;margin:-9px -7px 0 6px}
+#modalTitle,#assessmentTitle{margin-right:42px}
+#saveWarning{position:fixed;inset:auto 12px 12px;background:#ffe3bc;color:#562700;padding:16px;z-index:22}
+#toast{width:max-content;max-width:90vw}
+#reviewCount{margin-bottom:12px}
+.report-fields>label,.teacher-controls>label,.teacher-controls :is(input,select),.teacher-reply-label,.teacher-reply-label input,.report-fields :is(select,textarea),.select-label,.week-picker{max-width:100%;min-width:0}
+@media(max-width:1000px){
+  .learning-plan{padding:26px}
+  .progress-orbit{width:134px;margin:0 2%}
+  .progress-core strong{font-size:23px}
+  .progress-core{font-size:12px}
+  .public-hero{gap:24px}
+  .sample{padding:18px}.sample-sheet{padding:18px}
+  .lower-grid{grid-template-columns:1fr}
+}
+@media(max-width:850px){
+  .public-hero{grid-template-columns:1fr;padding:36px 0 18px}
+  .public-hero h1{font-size:clamp(34px,7vw,50px)}
+  .sample-sheet{min-height:0}
+  .schedule-event{flex-wrap:wrap}
+  .schedule-event div{flex:1 1 65%;min-width:0}
+  .schedule-event .event-open{min-height:38px;flex:auto}
+  .schedule-day-content,.schedule-geometry,.schedule-week,.schedule-stack,.schedule-day{min-width:0}
+  .schedule-assessments>div{display:grid;grid-template-columns:1fr}
+  .schedule-summary-title,.schedule-event{overflow-wrap:anywhere}
+}
+@media(max-width:700px){
+  .learning-plan{padding:22px;gap:12px;min-height:0}
+  .learning-plan p{max-width:none}
+  .progress-orbit{width:106px}
+  .progress-core{font-size:11px}
+  .progress-core strong{font-size:18px}
+  .step-actions{gap:14px;margin-top:18px}
+  .find-row{gap:10px}
+  .find-row input{flex-basis:100%}
+  .page-heading{flex-direction:column;align-items:stretch;gap:16px}
+  .homework-count,.teacher-reply-label{justify-items:start;max-width:100%}
+  .lesson-modal{padding:6px}
+  .modal-card{max-height:96dvh;padding:18px 14px}
+  .modal-footer,.quiz-actions,.schedule-controls,.schedule-week summary{flex-wrap:wrap;gap:10px}
+  .teacher-shell .button,.homework-count .button{white-space:normal}
+  .homework-card>.task-subject{display:none}
+  .homework-card,.lesson-card,.panel{padding:15px}
+  .homework-meta,.lesson-meta{flex-wrap:wrap}
+  .homework-self-check{padding:10px}
+  .self-check-question,.quiz-question{padding:12px 8px;margin-inline:0}
+  .quiz-numeric-answer input,.assessment-answer{max-width:100%;font-size:16px}
+  .schedule-week summary{display:grid}
+  .schedule-day{grid-template-columns:35px minmax(0,1fr);gap:6px}
+  .public-cta .button{white-space:normal}
+}
+@media(max-width:520px){
+  .learning-plan{flex-direction:column;align-items:stretch}
+  .progress-orbit{width:auto;margin:4px 0 0;background:transparent;aspect-ratio:auto;display:block}
+  .progress-core{display:flex;background:transparent;align-items:center;gap:7px;font-size:13px}
+  .progress-core strong{font-size:15px;color:#e1f5af}
+  .progress-orbit:before,.progress-orbit:after{display:none}
+  .sample{padding:14px}.sample-top{margin-bottom:12px;font-size:11px}
+  #sampleOptions{gap:6px}#sampleOptions button{font-size:15px}
+  .public-hero p{font-size:16px}.public-hero .step-actions{gap:12px}
+  .sample-sheet{padding:15px}
+  .lesson-card .lesson-index{width:34px;height:34px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.week-nav,.lesson-links{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.week-nav button{min-height:40px;min-width:40px;border:1px solid #c5d3c7;border-radius:9px;color:#234d38;background:#fff;font-weight:700;padding-inline:12px}
+.week-nav button:disabled{opacity:.5}
+.week-nav button:hover:enabled{background:#dfeddf}
+.schedule-controls{flex-wrap:wrap}
+.lesson-links{margin-bottom:14px}
+.lesson-links button{flex:auto}
+#lessonQuiz,.quiz-question,.assessment-question{scroll-margin-top:48px}
+.school-lesson-info{grid-template-columns:1fr}
+#teacherReplyStatus{overflow-wrap:anywhere}
+@media(max-width:700px){
+ .self-check-heading{display:block;margin-bottom:10px}
+ .self-check-heading .self-check-icon,.self-check-heading .self-check-score,.self-check-heading h4{display:none}
+ .self-check-heading p{margin:0}
+ .schedule-controls .week-legend{display:none}
+ .schedule-controls{gap:12px}
+ .week-nav{width:100%;justify-content:space-between}
+ .week-nav button:nth-child(2){flex:1}
+ .mobile-menu{width:40px;height:40px}
+ .assessment-open{white-space:normal}
+}
+

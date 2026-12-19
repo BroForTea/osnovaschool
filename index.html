@@ -1,11 +1,153 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f5f1"><title>Основа — онлайн-школа</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><style>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fffdf7"><title>Основа — онлайн-школа</title><style>
 .public-site{max-width:1200px;padding:0 28px;margin:auto}.public-nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e8e7df}.public-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#30372f;font:800 22px Manrope}.public-brand-mark{background:#6d805e;color:#fff;width:38px;height:38px;border-radius:12px;display:grid;place-items:center}.public-links{display:flex;align-items:center;gap:25px}.public-links a{color:#63665d;text-decoration:none;font-size:14px}.public-hero{padding:74px 0 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}.public-hero h1{font:800 clamp(38px,5vw,64px)/1.08 Manrope;letter-spacing:-2px;margin:14px 0 20px;color:#31362e}.public-hero p{font-size:18px;line-height:1.65;color:#575950;max-width:590px}.public-hero-art{min-height:330px;border-radius:30px;background:linear-gradient(145deg,#dcebd3 0%,#dce8f5 55%,#f7e8c8 100%);position:relative;overflow:hidden;display:grid;place-items:center}.public-orbit{width:245px;height:245px;border-radius:50%;background:#f8f6ed;box-shadow:inset -25px -18px #d8deca;display:grid;place-items:center;font:800 60px Manrope;color:#4d5d43;transform:rotate(-8deg)}.public-bubble{position:absolute;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 15px 30px #39452b15;font-weight:700}.public-bubble.one{top:35px;left:28px}.public-bubble.two{bottom:36px;right:24px}.public-section{padding:56px 0}.public-section h2{font:800 32px Manrope;margin:6px 0 10px;color:#34382f}.public-section-lead{color:#575950;line-height:1.6;max-width:650px}.public-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}.public-card{background:#fff;border:1px solid #eeede7;border-radius:14px;padding:22px;box-shadow:var(--shadow)}.public-card .symbol{width:42px;height:42px;border-radius:12px;background:#eff0e5;color:#65754f;display:grid;place-items:center;font-size:20px;font-weight:800}.public-card h3{font:700 17px Manrope;margin:16px 0 8px}.public-card p{color:#575950;font-size:14px;line-height:1.65;margin:0}.teacher-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}.teacher-entry{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid #ecebe4;border-radius:12px;padding:16px}.teacher-avatar{width:48px;height:48px;border-radius:50%;background:#eeedf4;color:#6b6287;display:grid;place-items:center;font-weight:800;font-size:19px}.teacher-entry h3{margin:0 0 4px;font-size:15px}.teacher-entry p{margin:0;color:#575950;font-size:13px}.teacher-entry small{display:block;margin-top:5px;color:#575950}.public-steps{counter-reset:steps;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:25px}.public-step{padding:20px;background:linear-gradient(140deg,#f5f0dc,#eaf1e5);border-radius:12px}.public-step:before{counter-increment:steps;content:'0' counter(steps);color:#4d5d43;font:800 20px Manrope}.public-step h3{font-size:16px;margin:14px 0 7px}.public-step p{font-size:14px;line-height:1.6;color:#575950;margin:0}.public-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:#53684e;color:#fff;padding:30px;border-radius:18px;margin:20px 0 50px}.public-cta h2{color:#fff;margin:0 0 7px}.public-cta p{margin:0;color:#e0e5d9}.public-footer{padding:20px 0 32px;border-top:1px solid #e8e7df;color:#575950;font-size:13px;display:flex;justify-content:space-between}.auth-modal{position:fixed;inset:0;background:#20261fcc;z-index:30;display:none;align-items:center;justify-content:center;padding:18px}.auth-modal.open{display:flex}.auth-box{position:relative;width:min(460px,100%);max-height:92vh;overflow:auto;background:#fbfaf7;border-radius:16px;padding:28px;box-shadow:0 25px 70px #0003}.auth-close{position:absolute;right:16px;top:12px;border:0;background:none;font-size:26px;color:#575950;cursor:pointer}.auth-box h2{font:800 25px Manrope;margin:4px 30px 6px 0}.auth-box>p{color:#575950;font-size:13px;line-height:1.5}.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:19px 0}.auth-tabs button{border:1px solid #e3e3da;border-radius:8px;padding:10px;background:white;color:#67695f;cursor:pointer;font-weight:700}.auth-tabs button.active{background:#e9ece2;color:#425542}.auth-form{display:grid;gap:12px}.auth-form label{display:grid;gap:6px;color:#686a60;font-size:13px;font-weight:600}.auth-form input,.auth-form select{border:1px solid #e0dfd7;border-radius:8px;padding:12px;background:#fff;font:15px 'DM Sans';color:#333}.auth-submit{width:100%;margin-top:4px;justify-content:center}.auth-message{min-height:20px;color:#84512f;font-size:13px}.auth-note{margin-top:15px;padding:10px 12px;background:#f0efe8;border-radius:8px;color:#575950;font-size:12px;line-height:1.5}.public-login{display:flex;gap:10px}.mobile-login{display:none}.public-login .button{white-space:nowrap}@media(max-width:760px){.mobile-login{display:flex}.public-links button{display:none}.public-site{padding:0 17px}.public-links{gap:12px}.public-links a{display:none}.public-hero{grid-template-columns:1fr;padding:45px 0 35px;gap:25px}.public-hero h1{font-size:42px;letter-spacing:-1px}.public-hero p{font-size:16px}.public-hero-art{min-height:240px}.public-grid,.public-steps{grid-template-columns:1fr}.teacher-list{grid-template-columns:1fr}.public-section{padding:36px 0}.public-section h2{font-size:26px}.public-cta{align-items:flex-start;flex-direction:column;padding:23px}.public-footer{gap:10px;flex-direction:column}.public-nav{height:68px}.public-brand{font-size:19px}.auth-box{padding:23px}}
-</style></head><body>
-<div class="public-site"><nav class="public-nav"><a class="public-brand" href="#top"><span class="public-brand-mark">о</span>основа<span style="color:#9aa474">.</span></a><div class="public-links"><a href="#about">Про школу</a><a href="#teachers">Учителі</a><a href="#program">Навчання</a><button class="button button-dark" data-open-auth>Увійти / Зареєструватися</button></div><div class="public-login mobile-login"><button class="button button-dark" data-open-auth>Увійти</button></div></nav>
-<main id="top"><section class="public-hero"><div><span class="eyebrow">ОНЛАЙН-ШКОЛА · 5 КЛАС</span><h1>Навчання, яке стає зрозумілим</h1><p>«Основа» — навчальний простір для спокійного й послідовного опанування математики та української мови. Математика й українська мова доступні учневі одразу. Теорія, вправи з підручників, тести й розклад зібрані в одному місці.</p><button class="button button-dark" data-open-auth>Почати навчання <span>→</span></button></div><div class="public-hero-art" aria-hidden="true"><div class="public-orbit">основа</div><span class="public-bubble one">Математика ∑</span><span class="public-bubble two">Українська мова А</span></div></section>
-<section class="public-section" id="about"><span class="eyebrow">ПРО ШКОЛУ</span><h2>Міцна основа для кожної теми</h2><p class="public-section-lead">Курс розрахований на п’ятий клас і триває 12 тижнів. Учень вивчає теми послідовно, повертається до пояснень і бачить власний поступ.</p><div class="public-grid"><article class="public-card"><span class="symbol">∑</span><h3>Математика</h3><p>Теоретичні пояснення, розібрані приклади, завдання з підручника та перевірка знань.</p></article><article class="public-card"><span class="symbol">А</span><h3>Українська мова</h3><p>Правила й мовні теми з поясненнями, прикладами, вправами та короткими тестами.</p></article><article class="public-card"><span class="symbol">▦</span><h3>Зручний план</h3><p>Чотири заняття на тиждень: два уроки математики та два уроки української мови.</p></article></div></section>
-<section class="public-section" id="teachers"><span class="eyebrow">КОМАНДА</span><h2>Учителі школи</h2><p class="public-section-lead">Навчальну програму поділено за напрямами. Профілі вчителів додає адміністрація школи.</p><div id="teacherRoster" class="teacher-list"></div></section>
-<section class="public-section" id="program"><span class="eyebrow">ЯК ПОБУДОВАНЕ НАВЧАННЯ</span><h2>Від першого пояснення до впевненої відповіді</h2><div class="public-steps"><article class="public-step"><h3>Вивчи тему</h3><p>Прочитай правило, докладне пояснення й приклад із потрібними позначеннями.</p></article><article class="public-step"><h3>Перевір розуміння</h3><p>Пройди короткий тест і побач пояснення до кожної відповіді.</p></article><article class="public-step"><h3>Виконай вправи</h3><p>Виконуй інтерактивні завдання за темами підручника на сайті й одразу дізнавайся результат.</p></article></div></section>
-<section class="public-cta"><div><h2>Готові почати?</h2><p>Створи профіль учня або вчителя й увійди до свого робочого простору.</p></div><button class="button button-light" data-open-auth>Обрати роль і продовжити →</button></section></main><footer class="public-footer"><span>© Основа — онлайн-школа</span><span>Навчання у власному темпі ✳</span></footer></div>
-<div class="auth-modal" id="authModal" aria-hidden="true"><section class="auth-box" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="auth-close" type="button" aria-label="Закрити" data-close-auth>×</button><span class="eyebrow">ОСНОВА · ОСОБИСТИЙ ПРОСТІР</span><h2 id="authTitle">Раді бачити</h2><p>Обери роль, потім введи ім’я користувача та пароль. Учень одразу отримує доступ до всіх предметів курсу — обирати предмет під час реєстрації не потрібно.</p><div class="auth-tabs"><button type="button" class="active" data-role="student">Я учень</button><button type="button" data-role="teacher">Я вчитель</button></div><div class="auth-tabs auth-mode-tabs"><button type="button" class="active" data-mode="login">Увійти</button><button type="button" data-mode="register">Створити профіль</button></div><form id="authForm" class="auth-form"><label>Ім’я користувача<input id="authUsername" required autocomplete="username" placeholder="Наприклад, Марія Коваль"></label><label>Пароль<input id="authPassword" required type="password" minlength="8" autocomplete="current-password" placeholder="Не менше 8 символів"></label><button class="button button-dark auth-submit" id="authSubmit">Увійти</button><div class="auth-message" id="authMessage" role="status"></div></form><div class="auth-note">Це демонстраційна версія. Профіль зберігається лише в цьому браузері. Не вводь справжні паролі чи особисті дані.</div></section></div><script src="auth.js"></script></body></html>
+</style><link rel="stylesheet" href="styles.css?v=261220a"><link rel="stylesheet" href="school.css?v=8"><link rel="stylesheet" href="home.css"></head><body class="index-page">
+<div class="public-site">
+  <nav class="mast" aria-label="Головна навігація">
+    <a class="wordmark" href="index.html" aria-label="Основа — головна"><svg viewBox="0 0 48 46" aria-hidden="true"><path d="M2 11Q2 8 5 9l17 7v28L4 37q-2-1-2-3Z" fill="#2a54ed"/><path d="M26 16 43 9q3-1 3 2v23q0 2-2 3l-18 7Z" fill="#2a54ed"/><path d="m24 0 3.1 6.1 6.8.9-5 4.6 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-5-4.6 6.8-.9Z" fill="#ff8a4f"/><path d="m9 24 7 3m17 0 6-3" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>основа<span>.</span></a>
+    <div class="mast-links"><a href="#program"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14"/></svg>Програма</a><a href="#practice"><svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="m15 5 4 4M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20l-5 1Z M14 20h7"/></svg>Пробний тест</a></div>
+    <button type="button" class="pill-btn sign-in" data-open-auth><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="12" cy="7.5" r="4"/><path d="M4.5 20c0-3.6 3.3-6 7.5-6s7.5 2.4 7.5 6"/></svg>Увійти</button>
+  </nav>
+  <main id="top">
+    <section class="intro"><div class="intro-copy">
+<div class="school-tag"><i></i> 5–6 класи &nbsp; · &nbsp; Онлайн-школа</div>
+<h1>Навчайся<br>у <em>своєму<svg viewBox="0 0 295 22" preserveAspectRatio="none" aria-hidden="true"><path d="M3 19 Q103 -7 292 6 Q120 13 3 19Z" fill="#ff793d" style="stroke:#ff793d" stroke-width="6" stroke-linejoin="round"/></svg></em> темпі</h1>
+<p>Розбирайся в математиці й українській мові крок за кроком. Почни з чотирьох завдань без реєстрації.</p>
+<div class="hero-buttons"><a class="pill-btn primary" href="#practice">Спробувати тест →</a><button class="join" data-signup data-open-auth>Створити профіль</button></div></div>
+<div class="hero-picture"><div class="orbit" aria-hidden="true"></div><svg class="buddy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 510" aria-hidden="true" focusable="false">
+<defs>
+<pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(18)"><circle fill="#19233b" cx="2" cy="2" r="1.1"/></pattern>
+<pattern id="check" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#fff9da" fill="none" stroke-width="1.7"/></pattern>
+</defs>
+<g class="sun"><path fill="#ffdf72" d="M129 338C77 213 165 41 327 43c127 2 236 119 204 246C498 420 396 459 265 438c-58-9-110-36-136-100Z"/><path fill="url(#check)" opacity=".8" d="M129 338C77 213 165 41 327 43c127 2 236 119 204 246C498 420 396 459 265 438c-58-9-110-36-136-100Z"/></g>
+<g stroke="#171d32" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6" fill="none">
+<g class="outer">
+<g transform="translate(37 67) rotate(-16 39 36)"><path fill="#f89062" d="M0 18 42 0l38 23-1 44-41 17L1 62Z"/><path fill="#ffb890" d="M0 18 42 0l38 23-42 17Z"/><path fill="#eb6248" d="M38 40 80 23l-1 44-41 17Z"/><path d="m15 39 12 7m-6-10 1 13m30 8 15-7"/><path d="M5 78q17 16 29 15M-3 87l13 10" stroke-width="3"/></g>
+<path stroke-dasharray="5 10" stroke-width="2.7" d="M60 348C-9 299 55 241 79 268c28 31-36 49-37-4 0-26 40-47 83-44"/>
+<g transform="translate(482 13) rotate(16 54 32)"><path fill="#fff" d="m0 27 103-23-35 66-22-23-18 16 1-26Z"/><path fill="#98b7ff" d="m29 37 74-33-57 43-18 16Z"/><path fill="#4568dd" d="m28 63 10-24 8 8Z"/><path d="M38 39 103 4" stroke-width="2.5"/></g>
+<path d="m384 55 8-20m5 32 24-15M154 80l-6-13m18 9 6-24m7 34 15-8" stroke-width="4.5"/>
+<g transform="translate(495 315) rotate(22 42 65)"><path fill="#ff825e" d="M29 3Q30-10 47-9q15 1 15 13l-1 119-16 34-17-34Z"/><path fill="#ffce50" d="m29 27 33 1-1 95-33-1Z"/><path d="m39 37-1 75m13-75-1 75" stroke-width="3"/><path fill="#fff1ce" d="m28 122 11-5 11 6 11 0-16 34Z"/><path fill="#171d32" d="m39 145 11-1-5 13Z"/><path fill="#fff" d="m28 12 35 1v16l-35-1Z"/><path d="M34 20h22" stroke-width="2"/></g>
+<path d="M545 299q12 0 20 7m-9-19 14 8M537 456l20-3m-23 15 10 2" stroke-width="3.2"/>
+<path fill="#7cd9bb" d="M587 166q-2 25-19 31 19 4 20 28 5-24 21-30-18-3-22-29Z"/>
+<path fill="#ff8158" d="M132 317q-2 20-17 26 15 3 17 20 3-17 17-21-15-4-17-25Z"/>
+<g transform="translate(-31 -26)"><path fill="#ffc730" d="M82 385c7-3 10 13 17 13 9 1 21-4 23 1 3 6-10 15-9 20 1 8 11 19 6 23-4 4-19-5-24-3-7 4-15 15-20 12-5-2 0-18-4-22-5-5-22-7-21-13 1-6 18-7 22-11 5-5 5-18 10-20Z"/>
+<path d="m81 414 1 5m14-8 1 5m-10 8q5 5 9-1" stroke-width="3"/>
+</g><circle cx="239" cy="48" r="7" fill="#3868ee"/><circle cx="585" cy="363" r="6" fill="#ffc538"/>
+</g>
+<ellipse cx="311" cy="470" rx="169" ry="13" fill="#171d32" stroke="none"/>
+<!-- Bent legs and canvas shoes -->
+<path d="M252 313q3 75-66 96M345 311q-31 56 51 91" stroke-width="19"/>
+<g transform="translate(173 416) rotate(37)" fill="#fffdf5">
+<path d="M-14-21 20-22q10 0 10 7l-2 12q-1 7-10 7l-35-1q-8 0-8-11t11-13Z"/>
+<path d="M-12-17v8M-1-18v10M9-19v9" stroke-width="2.6"/>
+<path d="M19-2q21 2 24 20l2 26H-63q-10-2-10-21 0-34 31-36 17-1 30 12l10 11Z"/>
+<path fill="#ff744a" d="M-33-8q11 4 22 16L6 1q22-11 32 6l7 26h-86q13-21 8-41Z"/>
+<path fill="#fffdf5" d="M-74 22q43 13 119 6l4 13q1 8-9 8H-54q-21 0-20-27Z"/>
+<path d="m-25 2 9-9m-1 17 8-8m-55 32 17 4" stroke-width="3.5"/>
+<circle cx="21" cy="13" r="6" fill="#fff"/>
+</g>
+<g transform="translate(394 399) rotate(-10)" fill="#fffdf5">
+<rect x="-25" y="-14" width="47" height="25" rx="9"/><path d="M-15-10v10M-4-10V1M7-10v10" stroke-width="2.6"/>
+<path d="M-18 6q-18-2-21 20l-2 28h113q8-16-4-34Q58 3 23 8l-12 8Z"/>
+<path fill="#ff754c" d="M-39 39q-2-35 16-35L2 14 27 6l14 2Q27 25 32 44Z"/>
+<path d="m15 5 7 12M5 11l6 10M49 17q10 2 13 10" stroke-width="3.5"/>
+<path d="M-42 39q50 8 115-4l3 12q0 12-23 12h-89q-8-1-6-20Z"/>
+<path d="m-33 49 32 2" stroke-width="2.6"/>
+<circle cx="-18" cy="24" r="6"/>
+</g>
+<!-- Ink arms -->
+<path d="M207 209Q126 311 111 214M394 231q83 55 95-39" stroke-width="16"/>
+<g transform="translate(100 190) rotate(-27)" fill="#fffef6">
+<path d="M-17 11q-15-3-16-19-2-10 6-12-2-13 9-14 2-12 16-9 9-5 21 6l11 15q5 9-6 23L12 15Z"/>
+<path d="M-27-20q21-5 20 7m-11-21q18 1 21 10m-5-19q10 4 14 14" stroke-width="3"/>
+<path d="M25 1q12-16-3-22-13-5-25 4-7 5-2 11t16 1"/>
+<rect x="-23" y="7" width="47" height="17" rx="8"/>
+</g>
+<!-- Textbook -->
+<g transform="rotate(-11 298 225)">
+<path fill="#1f3d99" d="M210 83h187q12 0 12 12v209q0 10-8 16l-27 25H200q-17 0-17-15V117Q183 92 210 83Z"/>
+<path fill="#fffdf4" d="M204 86h192l-15 24H186q0-16 18-24Z"/>
+<path fill="#fff5db" d="M379 107l22-18v216l-26 31Z"/>
+<path d="m391 139 1 137m-5 11v24M223 97h111" stroke-width="2.5"/>
+<path fill="#365dff" d="M207 106h165q11 0 11 10v216q0 13-13 13H195q-15 0-15-16V122q0-16 27-16Z"/>
+<path fill="#2446ce" d="M209 106v239h-14q-15 0-15-16V122q0-16 29-16Z"/>
+<path d="M190 133v87m0 12v25" stroke="#5f8bff" stroke-width="4"/>
+<path fill="url(#dot)" d="M377 229q-28 92-165 108h159q6 0 6-6Z" stroke="none"/>
+<path fill="#ff7957" d="M323 95h32l-12 13v39l-17-11-16 11v-39Z"/>
+<path d="M227 122h41" stroke="#9bbfff" stroke-width="4"/>
+<g fill="#171d32" stroke="none">
+<ellipse cx="257" cy="201" rx="10" ry="23"/><ellipse cx="313" cy="201" rx="10" ry="23"/>
+<ellipse fill="#fff" cx="260" cy="193" rx="3" ry="6"/><ellipse fill="#fff" cx="316" cy="193" rx="3" ry="6"/>
+<ellipse fill="#ff977a" cx="233" cy="225" rx="13" ry="7"/><ellipse fill="#ff977a" cx="336" cy="225" rx="13" ry="7"/>
+</g>
+<path d="M241 166q10-14 23-5m38-2q13-7 23 6" stroke-width="5.2"/>
+<path fill="#171d32" d="M247 238q41 19 76-2-9 40-39 40-25-1-37-38Z"/>
+<path fill="#ff856f" d="M262 266q21-20 42 3-23 17-42-3Z" stroke-width="3"/>
+<path d="M241 242q3-7 10-8m67-2q7 0 11 7" stroke-width="4"/>
+</g>
+<!-- Waving glove -->
+<g transform="translate(486 161) rotate(12)" fill="#fffdf6">
+<path d="M-13 28C-33 20-50-9-38-16c7-4 15 4 19 10-8-18-21-52-6-55 11-2 18 26 22 34-1-31 3-48 15-45 11 3 4 31 3 46 9-20 20-35 29-28 9 8-9 32-12 41 8-10 20-19 25-10 6 12-12 42-31 50Z"/>
+<path d="M-19-6Q2-13 12 2M-3 17Q-2 4 10 2M31-13l-3 8M14-26l-2 8" stroke-width="3.3"/>
+<rect x="-19" y="22" width="49" height="19" rx="10"/>
+</g>
+<path d="M552 111q12 9 12 26m-2-41q13 6 16 21" stroke-width="4"/>
+</g></svg>
+
+</div></section>
+<section class="numbers" aria-label="Курс у цифрах"><div><i class="swatch blue"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8 12 3l10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg></i><span><b>2</b>предмети</span></div><div><i class="swatch gold"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q8 3 2 4.5v15Q8 18 12 21q4-3 10-1.5v-15Q16 3 12 6Zm0 0v15"/></svg></i><span><b>144</b>теми в каталозі</span></div><div><i class="swatch mint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20l-5 1ZM14 6l4 4M4 16l4 4"/></svg></i><span><b>4</b>пробні завдання</span></div><div><i class="swatch coral"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 1 0 6 8a6 6 0 1 0 12 0ZM8 13l-2 9 6-3 6 3-2-9m-6-5 1.5 1.5L14 7"/></svg></i><span><b>36</b>тижнів програми</span></div></section>
+<section id="program" class="spread"><div><div class="cap">01 &nbsp; / &nbsp; ПРОГРАМА</div><h2>Обери свій предмет</h2>
+<p>Обери предмет або знайди урок за номером чи назвою теми.</p>
+<div class="routes">
+<a href="#findTopic" data-course="Математика"><strong>×÷</strong><span>Математика<small>72 теми</small></span>↗</a>
+<a href="#findTopic" data-course="Українська мова"><strong>Аа</strong><span>Українська мова<small>72 теми</small></span>↗</a>
+</div></div>
+<div><label class="lookup"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="findTopic" type="search" aria-label="Пошук за темою або номером уроку" placeholder="Тема або номер уроку"></label>
+<div id="matchCount" role="status"></div><ol id="matches" hidden></ol><div id="weeks"></div><button id="showWeeks" aria-controls="weeks" aria-expanded="false">Усі 144 уроки ↓</button></div>
+    </section>
+    <section id="practice" class="spread"><div><div class="cap">02 / САМОПЕРЕВІРКА</div><h2>Перевір себе</h2><p>Спробуй чотири завдання без реєстрації. Спробуй іншу відповідь, якщо перша не підійшла.</p><p>У кабінеті є окремий розділ для роботи над помилками. Повторюй складні завдання без зміни оцінок.</p></div>
+      <section class="sample" aria-label="Пробні завдання"><div class="sample-top"><span>ПРОБНИЙ ТЕСТ</span><span id="sampleNumber"></span></div><div class="sample-sheet"><div id="sampleSubject"></div><h2 id="sampleTitle" tabindex="-1"></h2><div id="sampleOptions"></div><p role="status" id="sampleFeedback"></p><button class="button button-dark" id="sampleNext" hidden>Далі →</button></div></section>
+    </section>
+    
+  </main>
+  <footer class="mast"><a class="wordmark" href="index.html" aria-label="Основа — головна"><svg viewBox="0 0 48 46" aria-hidden="true"><path d="M2 11Q2 8 5 9l17 7v28L4 37q-2-1-2-3Z" fill="#2a54ed"/><path d="M26 16 43 9q3-1 3 2v23q0 2-2 3l-18 7Z" fill="#2a54ed"/><path d="m24 0 3.1 6.1 6.8.9-5 4.6 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-5-4.6 6.8-.9Z" fill="#ff8a4f"/><path d="m9 24 7 3m17 0 6-3" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>основа<span>.</span></a><a href="#top">На початок ↑</a></footer>
+</div>
+<div class="auth-modal" id="authModal" aria-hidden="true"><section class="auth-box" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="auth-close" type="button" aria-label="Закрити" data-close-auth>×</button><span class="eyebrow">ОСНОВА · ОСОБИСТИЙ ПРОСТІР</span><div class="auth-mark"><svg viewBox="0 0 48 46" aria-hidden="true"><path d="M2 11Q2 8 5 9l17 7v28L4 37q-2-1-2-3Z" fill="#2a54ed"/><path d="M26 16 43 9q3-1 3 2v23q0 2-2 3l-18 7Z" fill="#2a54ed"/><path d="m24 0 3.1 6.1 6.8.9-5 4.6 1.2 6.8-6.1-3.2-6.1 3.2 1.2-6.8-5-4.6 6.8-.9Z" fill="#ff8a4f"/><path d="m9 24 7 3m17 0 6-3" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg>основа<span>.</span></div><h2 id="authTitle">Раді бачити</h2><p>Обери роль. Якщо ти тут уперше, створи профіль учня. Учительські профілі надає школа.</p><div class="auth-tabs"><button type="button" class="active" data-role="student">Я учень</button><button type="button" data-role="teacher">Я вчитель</button></div><div class="auth-tabs auth-mode-tabs"><button type="button" class="active" data-mode="login">Увійти</button><button type="button" data-mode="register">Створити профіль</button></div><form id="authForm" class="auth-form"><label>Ім’я користувача<input id="authUsername" required autocomplete="username" placeholder="Наприклад, Сокіл"></label><label>Пароль<input id="authPassword" required type="password" minlength="8" autocomplete="current-password" placeholder="Не менше 8 символів"></label><button class="button button-dark auth-submit" id="authSubmit">Увійти</button><div class="auth-message" id="authMessage" role="status"></div></form><div class="auth-note">Це демонстраційна версія. Профіль зберігається лише в цьому браузері. Не вводь справжні паролі чи особисті дані.</div></section></div><script src="curriculum.js"></script><script src="book-curriculum.js"></script><script src="more-lessons.js?v=6"></script><script src="school.js?v=8"></script><script src="auth.js?v=261220a"></script><script>
+document.addEventListener('DOMContentLoaded',()=>{
+  for(const link of document.querySelectorAll('[data-course]')){
+    link.onclick=e=>{
+      e.preventDefault();
+      field.value=link.dataset.course;
+      filter();
+      field.focus({preventScroll:true});
+      field.select();
+      field.scrollIntoView({block:'center'});
+    };
+  }
+  const field=document.querySelector('#findTopic'), weeks=document.querySelector('#weeks'),
+    more=document.querySelector('#showWeeks'), results=document.querySelector('#matches'),
+    status=document.querySelector('#matchCount');
+  const norm=t=>t.toLowerCase().replace(/[’‘ʼ']/g,'').trim();
+  function filter(){
+    const q=norm(field.value), num=q.match(/^(?:урок\s*)?№?\s*(\d+)$/);
+    weeks.hidden=more.hidden=!!q;
+    results.hidden=!q;
+    results.replaceChildren();
+    status.textContent='';
+    if(!q)return;
+    let count=0;
+    for(const row of [...weeks.querySelectorAll('li')].sort((a,b)=>parseInt(a.textContent.slice(5))-parseInt(b.textContent.slice(5)))){
+      const title=row.textContent, subject=row.closest('div').querySelector('b').textContent;
+      if(num?parseInt(title.slice(5))!==Number(num[1]):(['математика','українська мова'].includes(q)?norm(subject)!==q:!norm(subject+' '+title).includes(q)))continue;
+      const item=document.createElement('li'), caption=document.createElement('small');
+      caption.textContent=subject;
+      item.append(caption,title);
+      results.append(item);count++;
+    }
+    status.textContent=count?'Знайдено уроків — '+count:'Нічого не знайдено. Введи іншу тему або число від 1 до 144.';
+    results.scrollTop=0;
+  }
+  field.addEventListener('input',filter);
+  filter();
+});
+</script></body></html>
